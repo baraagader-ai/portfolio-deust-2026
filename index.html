@@ -1,38 +1,138 @@
-<!doctype html>
-<html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mon portfolio -accueil</title>
-    <link rel="stylesheet" href="css/variable.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
 
-  <body>
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio - GADER BARAA</title>
+
+    <link rel="stylesheet" href="css/variable.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- EN-TÊTE -->
     <header>
-      <h1>Portfolio GADER Baraa</h1>
-      <nav>
-        <a href="index.html"> Accueil</a>
-        <a href="cv.html"> Mon cv</a>
-        <a href="Projet.html"> Mes projets </a>
-        <a href="contact.html"> Contact</a>
-      </nav>
+        <h1>GADER BARAA.</h1>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="cv.html">CV</a>
+            <a href="#projets">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </header>
+
     <main>
-      <section>
-        <h2>Bienvenue sur mon portfolio</h2>
-        <p>Étudiante en DEUST Webmaster et Métiers de l Internet à ULCO</p>
-      </section>
-      <aside>
-        <h2>à propos de moi</h2>
-        <p>
-          Je m'intéresse à la création de sites web, au Designe graphique et aux
-          Technologies numériques.
-        </p>
-      </aside>
+
+        <!-- ACCUEIL -->
+        <section id="accueil">
+
+            <h2>Créer. Imaginer. Développer.</h2>
+
+            <p>
+                Étudiante en DEUST Webmaster et Métiers de l'Internet à l'ULCO.
+            </p>
+
+            <p class="specialite">
+                Design graphique · Développement web
+            </p>
+
+        </section>
+
+        <!-- À PROPOS -->
+        <section id="apropos">
+
+            <h2>À propos de moi</h2>
+
+            <p>
+                Je m'intéresse à la création de sites web,
+                au design graphique et aux technologies numériques.
+            </p>
+
+        </section>
+
+        <!-- COMPÉTENCES ET PROJETS -->
+        <section id="realisations">
+
+            <!-- COMPÉTENCES -->
+            <div id="competences">
+
+                <h2>Mes compétences</h2>
+
+                <p>
+                    Photoshop · Illustrator · InDesign · HTML · CSS
+                </p>
+
+            </div>
+
+            <!-- PROJETS -->
+            <section id="projets">
+
+                <h2>Mes projets</h2>
+
+                <div class="galerie">
+
+                    <!-- PROJET GRAPHIQUE -->
+                    <article class="card">
+
+                        <img src="image/projet1.webp"
+                             alt="Campagne de communication visuelle">
+
+                        <h3>Projet graphique</h3>
+
+                        <p>
+                            Campagne de communication visuelle
+                            pour le Secours Catholique de Calais.
+                        </p>
+
+                    </article>
+
+                    <!-- IDENTITÉ VISUELLE -->
+                    <article class="card">
+
+                        <img src="image/projet2.svg"
+                             alt="Logo Luis Baraa">
+
+                        <h3>Création d'identité visuelle</h3>
+
+                        <p>
+                            Création d'un logo et d'une identité graphique.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <p>
+                Échangeons sur vos projets et les opportunités de stage.
+            </p>
+
+            <a href="contact.html">Me contacter</a>
+
+        </section>
+
     </main>
+
+    <!-- PIED DE PAGE -->
     <footer>
-      <p>2026 - Mon Portfolio</p>
+
+        <p>GADER BARAA · Portfolio · 2026</p>
+
     </footer>
-  </body>
+
+</body>
 </html>
