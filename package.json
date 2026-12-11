@@ -1,23 +1,12 @@
+
 {
   "name": "portfolio-deust-2026",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Portfolio DEUST",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css",
+    "watch": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/baraagader-ai/portfolio-deust-2026.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/baraagader-ai/portfolio-deust-2026/issues"
-  },
-  "homepage": "https://github.com/baraagader-ai/portfolio-deust-2026#readme",
   "dependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5"

@@ -1,9 +1,8 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap");
+
 @import "tailwindcss";
 
 @theme {
-  --color-marque: #e11d48;
-
+  --color-marque:#8EAD9F;
   --font-titre: "Poppins", sans-serif;
 }
