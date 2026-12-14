@@ -1,164 +1,67 @@
-/* Section
-/* =====================================
-   1. STYLE GENERAL
-===================================== */
 
+
+
+
+/* STYLE GENERAL */
 body {
     font-family: Arial, sans-serif;
-    background-color: #F4F0E9;
+    background: #F4F0E9;
     color: #202B35;
     margin: 0;
-    padding: 0;
     line-height: 1.6;
 }
 
-/* =====================================
-   2. EN-TETE
-===================================== */
+header, main {
+    padding: 25px 5%;
+}
 
 header {
-    background-color: #F4F0E9;
-    padding: 25px 5%;
     border-bottom: 1px solid #B9B2A7;
 }
-
-header h1 {
-    color: #202B35;
-    font-size: 32px;
-    margin: 0;
-}
-
-/* =====================================
-   3. MENU DE NAVIGATION
-===================================== */
 
 nav {
     display: flex;
     justify-content: space-between;
     gap: 20px;
-    margin-top: 20px;
 }
 
 nav a {
-    color: #424B52;
+    color: #202B35;
     text-decoration: none;
-    font-weight: bold;
-    transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #B56B50;
-}
-
-/* =====================================
-   4. CONTENU PRINCIPAL
-===================================== */
-
-main {
-    padding: 30px 5%;
-}
-
-/* =====================================
-   5. SECTIONS
-===================================== */
-
-section {
-    padding: 30px;
-    margin-bottom: 30px;
+    color: #8EAD9F;
 }
 
 h2 {
     color: #202B35;
-    font-size: 28px;
 }
 
 h3 {
-    color: #B56B50;
+    color: #8EAD9F;
 }
 
-/* =====================================
-   6. PRESENTATION
-===================================== */
-
+/* ACCUEIL */
 #accueil {
-    background-color: #F4F0E9;
     padding: 50px 30px;
 }
 
-#accueil p {
-    color: #424B52;
-    font-size: 18px;
-}
-
-/* =====================================
-   7. A PROPOS
-===================================== */
-
 #apropos {
-    background-color: #FFFFFF;
+    background: white;
 }
 
-#apropos p {
-    color: #424B52;
+/* COMPETENCES */
+#competences, #projets {
+    background: #202B35;
+    color: white;
 }
 
-/* =====================================
-   8. COMPETENCES
-===================================== */
-
-#competences {
-    background-color: #202B35;
-    color: #FFFFFF;
+#competences h2, #projets h2 {
+    color: white;
 }
 
-#competences h2 {
-    color: #FFFFFF;
-}
-
-#competences ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding: 0;
-    list-style: none;
-}
-
-#competences li {
-    background-color: #34434C;
-    color: #FFFFFF;
-    padding: 12px 18px;
-    border-radius: 5px;
-}
-
-/* =====================================
-   9. FORMATION ET EXPERIENCES
-===================================== */
-
-#formation,
-#experience {
-    background-color: #FFFFFF;
-}
-
-#formation li,
-#experience article {
-    padding: 15px;
-    margin-bottom: 15px;
-    border-bottom: 1px solid #B9B2A7;
-}
-
-/* =====================================
-   10. PROJETS
-===================================== */
-
-#projets {
-    background-color: #202B35;
-    color: #FFFFFF;
-}
-
-#projets h2 {
-    color: #FFFFFF;
-}
-
+/* PROJETS */
 #projets .galerie {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -166,10 +69,9 @@ h3 {
 }
 
 .card {
-    background-color: #F4F0E9;
+    background: #F4F0E9;
     color: #202B35;
     padding: 20px;
-    border-radius: 8px;
 }
 
 .card img {
@@ -177,82 +79,64 @@ h3 {
     height: 250px;
     object-fit: contain;
 }
-}
 
-.card h3 {
-    color: #B56B50;
-}
-
-.card a {
-    color: #202B35;
-}
-
-/* =====================================
-   11. EFFET AU SURVOL
-===================================== */
-
-.card a:hover {
-    color: #B56B50;
-}
-
-/* =====================================
-   12. CONTACT
-===================================== */
-
+/* CONTACT */
 #contact {
-    background-color: #D9D1C4;
+    background: #D9D1C4;
 }
 
-#contact a {
-    color: #202B35;
-    text-decoration: none;
+/* CV */
+.cv-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
 }
 
-#contact a:hover {
-    color: #B56B50;
+.cv-principal section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
 }
 
-/* =====================================
-   13. PIED DE PAGE
-===================================== */
+.cv-lateral {
+    background: #202B35;
+    color: white;
+    padding: 20px;
+}
 
+.cv-lateral h2 {
+    color: #8EAD9F;
+}
+
+/* FOOTER */
 footer {
-    background-color: #202B35;
-    color: #FFFFFF;
+    background: #202B35;
+    color: white;
     text-align: center;
     padding: 20px;
 }
 
-/* =====================================
-   14. RESPONSIVE DESIGN
-===================================== */
-
+/* RESPONSIVE */
 @media screen and (max-width: 768px) {
-
-    header {
-        padding: 20px;
-    }
-
     nav {
         flex-direction: column;
-        gap: 10px;
     }
 
-    main {
-        padding: 15px;
-    }
-
-    section {
-        padding: 20px;
-    }
-
-    #projets .galerie {
+    #projets .galerie,
+    .cv-container {
         grid-template-columns: 1fr;
     }
-
-    #competences ul {
-        flex-direction: column;
-    }
-
 }
- Formation */
+
+html, body {
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
